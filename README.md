@@ -1,2 +1,2 @@
 # Quadratic-Equation-solver
-system to solve the many quadratic equations as much as possible, and write the solution at the same time.
+A C program that solves quadratic equations using the discriminant method, determining whether the roots are distinct, repeated, or complex. It uses separate functions for calculations and supports solving multiple equations.
