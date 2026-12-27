@@ -7,6 +7,7 @@ A C program that solves quadratic equations of the form **ax² + bx + c = 0** us
 - Handles two distinct roots, one repeated root, and complex roots
 - Uses separate functions for the calculations
 - Solves multiple equations in one run
+- when user entered a as 0, automatically program ends and ask him/her to try again because in quadratic equations x² always has coefficient.
 
 ## How It Works
 
