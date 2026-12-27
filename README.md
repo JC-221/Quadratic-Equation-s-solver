@@ -40,10 +40,4 @@ Root 2 is x2=1.0
 S={2.0, 1.0}
 ```
 
-Press **Ctrl + C** to exit.
-
-## Limitations
-
-- `a` must not be 0
-- Enter numbers only, as invalid input can cause an endless loop
-- Results are rounded to one decimal place
+Press **Ctrl + C** to exit
